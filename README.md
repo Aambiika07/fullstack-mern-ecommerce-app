@@ -12,16 +12,56 @@ Currently, two official plugins are available:
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 
 
-## 📸 Project Screenshots
+# 🛍️ AK Collection - MERN E-Commerce Web Application
 
-### 🏠 Landing Page
-![Landing Page](./screenshot/landingpage.png)
+A full-stack e-commerce website built using the MERN stack (MongoDB, Express, React, Node.js).
 
-### 🛍️ Collection Page
-![Collection Page](./screenshot/collection-page.png)
+---
 
-### 🛒 Cart Page
-![Cart Page](./screenshot/cart-page.png)
+## 🚀 Features
 
-### 📞 Contact Page
-![Contact Page](./screenshot/contactus-page.png)
+- User authentication (Login/Register)
+- Product listing page
+- Shopping cart system
+- Order placement
+- Admin functionality
+- Responsive UI
+
+---
+
+## 🏠 Landing Page
+
+<img src="./screenshot/landingpage.png" width="900">
+
+---
+
+## 🛍️ Collection Page
+
+<img src="./screenshot/collection-page.png" width="900">
+
+---
+
+## 🛒 Cart Page
+
+<img src="./screenshot/cart-page.png" width="900">
+
+---
+
+## 📞 Contact Page
+
+<img src="./screenshot/contactus-page.png" width="900">
+
+---
+
+## 🛠️ Tech Stack
+
+- MongoDB
+- Express.js
+- React.js
+- Node.js
+- Tailwind CSS
+
+---
+
+## 📂 Project Structure
+
