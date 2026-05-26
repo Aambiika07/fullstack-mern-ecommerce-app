@@ -10,3 +10,18 @@ Currently, two official plugins are available:
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+## 📸 Project Screenshots
+
+### 🏠 Landing Page
+![Landing Page](./screenshot/landingpage.png)
+
+### 🛍️ Collection Page
+![Collection Page](./screenshot/collection-page.png)
+
+### 🛒 Cart Page
+![Cart Page](./screenshot/cart-page.png)
+
+### 📞 Contact Page
+![Contact Page](./screenshot/contactus-page.png)
